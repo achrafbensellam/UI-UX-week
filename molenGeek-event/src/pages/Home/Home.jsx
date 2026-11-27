@@ -5,6 +5,10 @@ import heropic from '../../assets/img/hero.jpg'
 import devpic from '../../assets/img/dev.jpg'
 import uiuxpic from '../../assets/img/uiux.jpg'
 import aipic from '../../assets/img/ai.jpg'
+import coach1 from '../../assets/img/c2.png'
+import coach2 from '../../assets/img/c1.png'
+import coach3 from '../../assets/img/c3.png'
+import coach4 from '../../assets/img/c4.png'
 function HomePage() {
     return (
         <>
@@ -81,6 +85,102 @@ function HomePage() {
                                 , texto prtimemtertreuss insafe
                                 and vorctenfaiticires..</p>
                             <button className='group-hover:bg-[#cf063c] transition-all duration-500  bg-[#17203d] text-white font-[700] px-6 cursor-pointer py-2 rounded-[10px] mt-5 '>Choose this track</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            {/* //? COACHES section */}
+            <section className='bg-[#b9d8ea] py-[4%] px-[8%]'>
+                <div className='flex flex-col justify-center items-center text-center'>
+                    <p className='border-2 bg-[rgba(23,32,61,0.584)] text-[#17203d] w-fit rounded-[7px] px-2 font-[700]'>COACHES</p>
+                    <p className='font-[700] text-[40px] text-[#17203d]'>Meet Your Coaches</p>
+                    <p className='text-[#17203d] text-center w-[30%]'>Maternai desate dawcatiung; praivaau oresnadcoer uisicul deusa
+                        inui cortorhs soogwdnd cenylusieliyh-perewy utnto
+                        professionwel conmumcationg..</p>
+                </div>
+                <div className='grid grid-cols-4 gap-5 mt-10'>
+                    <div className='border-2 dorder-[#17203d] rounded-[10px] p-2 bg-[rgba(223,237,239,0.584)] hover:border-[red] hover:-translate-y-[10px] transition-transform duration-[1000ms] ease-in-out'>
+                        <div className='h-[280px]'>
+                            <img className='rounded-[10px] object-cover h-full' src={coach1} alt="" />
+                        </div>
+                        <div className='py-2'>
+                            <p className='text-center font-[700] text-[#17203d] text-[25px]'>Zakariya El Dahar</p>
+                            <p className='text-[#cf063c] text-center font-[700] py-1'>LEAD FULL-STACK COACH</p>
+                            <p className='text-[#17203d] text-center'>ormer fintech engineer turne
+                                Former fintech engineer turned
+
+                                Tech storyteller and video producer
+
+                                Brussels tech educator. Passiona
+
+                                Applied machine learning practitioner
+
+                                about teaching clean React
+                                architecture and helping juniors ship
+                                their first live product</p>
+                        </div>
+                    </div>
+                    <div className='border-2 dorder-[#17203d] rounded-[10px] p-2 bg-[rgba(223,237,239,0.584)] hover:border-[red] hover:-translate-y-[10px] transition-transform duration-[1000ms] ease-in-out'>
+                        <div className=' h-[280px]'>
+                            <img className='rounded-[10px] object-cover h-full' src={coach3} alt="" />
+                        </div>
+                        <div className='py-2'>
+                            <p className='text-center font-[700] text-[#17203d] text-[25px]'>Hamza Oufkir</p>
+                            <p className='text-[#cf063c] text-center font-[700] py-1'>DRINCIDAI PRODUCT DESIGN</p>
+                            <p className='text-[#17203d] text-center'>ormer fintech engineer turne
+                                Former fintech engineer turned
+
+                                Tech storyteller and video producer
+
+                                Brussels tech educator. Passiona
+
+                                Applied machine learning practitioner
+
+                                about teaching clean React
+                                architecture and helping juniors ship
+                                their first live product</p>
+                        </div>
+                    </div>
+                    <div className='border-2 dorder-[#17203d] rounded-[10px] p-2 bg-[rgba(223,237,239,0.584)] hover:border-[red] hover:-translate-y-[10px] transition-transform duration-[1000ms] ease-in-out'>
+                        <div className='h-[280px]'>
+                            <img className='rounded-[10px] object-cover h-full' src={coach4} alt="" />
+                        </div>
+                        <div className='py-2'>
+                            <p className='text-center font-[700] text-[#17203d] text-[25px]'>Ossam Jebrane</p>
+                            <p className='text-[#cf063c] text-center font-[700] py-1'>AL& DATA ENGINEER</p>
+                            <p className='text-[#17203d] text-center'>ormer fintech engineer turne
+                                Former fintech engineer turned
+
+                                Tech storyteller and video producer
+
+                                Brussels tech educator. Passiona
+
+                                Applied machine learning practitioner
+
+                                about teaching clean React
+                                architecture and helping juniors ship
+                                their first live product</p>
+                        </div>
+                    </div>
+                    <div className='border-2 dorder-[#17203d] rounded-[10px] p-2 bg-[rgba(223,237,239,0.584)] hover:border-[red] hover:-translate-y-[10px] transition-transform duration-[1000ms] ease-in-out'>
+                        <div className='h-[280px]'>
+                            <img className='rounded-[10px] object-cover h-full' src={coach2} alt="" />
+                        </div>
+                        <div className='py-2'>
+                            <p className='text-center font-[700] text-[#17203d] text-[25px]'>Bassam Rafik</p>
+                            <p className='text-[#cf063c] text-center font-[700] py-1'>TECK CREATOR & VIDEO PRODUCER</p>
+                            <p className='text-[#17203d] text-center'>ormer fintech engineer turne
+                                Former fintech engineer turned
+
+                                Tech storyteller and video producer
+
+                                Brussels tech educator. Passiona
+
+                                Applied machine learning practitioner
+
+                                about teaching clean React
+                                architecture and helping juniors ship
+                                their first live product</p>
                         </div>
                     </div>
                 </div>

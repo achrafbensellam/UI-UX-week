@@ -2,7 +2,5 @@
 @import "tailwindcss";
 
 .s{
-    background-color: rgba(23, 32, 61, 0.584);
-   display: grid;
-   grid-template-columns: 1fr 1fr 1fr ;
+    background-color: rgba(223, 237, 239, 0.584);
 }
