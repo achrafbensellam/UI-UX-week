@@ -1,6 +1,6 @@
 /** ============================ start besmillah ================================*/
 @import "tailwindcss";
 
-.s:hover{
-    background-color: rgba(223, 237, 239, 0.584);
+.s{
+    background-color: rgba(68, 114, 148, 0.584);
 }
