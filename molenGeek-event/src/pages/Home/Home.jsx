@@ -1,5 +1,5 @@
 /** ============================ start besmillah ================================*/
-import './Home.css';
+
 import { FaArrowRight } from "react-icons/fa";
 import heropic from '../../assets/img/hero.jpg'
 import devpic from '../../assets/img/dev.jpg'

@@ -1,5 +1,5 @@
 /** ============================ start besmillah ================================*/
-import './Header.css'
+
 import { FaArrowRight } from "react-icons/fa";
 function PageHeader() {
     return (
