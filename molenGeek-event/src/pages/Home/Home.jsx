@@ -9,7 +9,30 @@ import coach1 from '../../assets/img/c2.png'
 import coach2 from '../../assets/img/c1.png'
 import coach3 from '../../assets/img/c3.png'
 import coach4 from '../../assets/img/c4.png'
+import { IoIosArrowDown } from "react-icons/io";
+import { useState } from 'react';
 function HomePage() {
+    const [showFAQ,setShowFAQ] = useState(false);
+    const [showFAQ2,setShowFAQ2] = useState(false);
+    const [showFAQ3,setShowFAQ3] = useState(false);
+    const [showFAQ4,setShowFAQ4] = useState(false);
+    const [showFAQ5,setShowFAQ5] = useState(false);
+    const handlShowFAQ1 = ()=>{
+        showFAQ? setShowFAQ(false):setShowFAQ(true)
+    }
+    const handlShowFAQ2 = ()=>{
+        showFAQ2? setShowFAQ2(false):setShowFAQ2(true)
+    }
+    const handlShowFAQ3 = ()=>{
+        showFAQ3? setShowFAQ3(false):setShowFAQ3(true)
+    }
+    const handlShowFAQ4 = ()=>{
+        showFAQ4? setShowFAQ4(false):setShowFAQ4(true)
+    }
+    const handlShowFAQ5 = ()=>{
+        showFAQ5? setShowFAQ5(false):setShowFAQ5(true)
+    }
+
     return (
         <>
             {/* //? hero section */}
@@ -182,6 +205,50 @@ function HomePage() {
                                 architecture and helping juniors ship
                                 their first live product</p>
                         </div>
+                    </div>
+                </div>
+            </section>
+            {/* //? FAQ section */}
+            <section  className='bg-[#b9d8ea] py-[4%] px-[8%] border-1 border-[]'>
+                <div className='flex flex-col justify-center items-center text-center'>
+                    <p className='border-2 bg-[rgba(23,32,61,0.584)] text-[#17203d] w-fit rounded-[7px] px-2 font-[700]'>FAQ</p>
+                    <p className='font-[700] text-[40px] text-[#17203d]'>Frequently Asked Questions</p>
+                </div>
+                <div className='mt-15'>
+                    <div>
+                        <div onClick={handlShowFAQ1} className='mt-3 hover:bg-[rgba(223,237,239,0.584)] cursor-pointer flex items-center justify-between border-1 px-5 py-3 rounded-[5px]'>
+                            <p className='font-[700]'>Is TechCamp 2026 really free to attend?</p>
+                            <IoIosArrowDown/>
+                        </div>
+                        <p className= {showFAQ?'block px-5 py-3 bg-[]':'hidden'}>Yes! TechCamp 2026 is 100% free and sponsored by MolenGeek Brussels for all registered participants. Spots are capped at 60 builders to guarantee personal coaching, so early registration is strongly recommended.</p>
+                    </div>
+                    <div>
+                        <div onClick={handlShowFAQ2} className='mt-3 hover:bg-[rgba(223,237,239,0.584)] cursor-pointer flex items-center justify-between border-1 px-5 py-3 rounded-[5px]'>
+                            <p className='font-[700]'>What skill level is required to join?</p>
+                            <IoIosArrowDown/>
+                        </div>
+                        <p className= {showFAQ2?'block px-5 py-3 bg-[]':'hidden'}>Open to all levels! Whether you are writing your very first line of code, opening Figma for the first time, or already creating digital content, our coaches pair you with teammates and tailor exercises to your experience.</p>
+                    </div>
+                    <div>
+                        <div onClick={handlShowFAQ3} className='mt-3 hover:bg-[rgba(223,237,239,0.584)] cursor-pointer flex items-center justify-between border-1 px-5 py-3 rounded-[5px]'>
+                            <p className='font-[700]'>What is the daily schedule for March 14–16, 2026?</p>
+                            <IoIosArrowDown/>
+                        </div>
+                        <p className= {showFAQ3?'block px-5 py-3 bg-[]':'hidden'}>The bootcamp runs across three full days (March 14–16, 2026) from 09:30 to 17:30 daily, plus an optional Saturday evening Creator Showcase & Networking session in the MolenGeek studio.</p>
+                    </div>
+                    <div>
+                        <div onClick={handlShowFAQ4} className='mt-3 hover:bg-[rgba(223,237,239,0.584)] cursor-pointer flex items-center justify-between border-1 px-5 py-3 rounded-[5px]'>
+                            <p className='font-[700]'>Where in Brussels does TechCamp 2026 take place?</p>
+                            <IoIosArrowDown/>
+                        </div>
+                        <p className= {showFAQ4?'block px-5 py-3 bg-[]':'hidden'}>At the main MolenGeek Campus: Place de la Minoterie 10, 1080 Molenbeek-Saint-Jean, Brussels—just a 2-minute walk from Comte de Flandre and Ribaucourt metro stations.</p>
+                    </div>
+                    <div>
+                        <div onClick={handlShowFAQ5} className='mt-3 hover:bg-[rgba(223,237,239,0.584)] cursor-pointer flex items-center justify-between border-1 px-5 py-3 rounded-[5px]'>
+                            <p className='font-[700]'>What do I need to bring with me?</p>
+                            <IoIosArrowDown/>
+                        </div>
+                        <p className= {showFAQ5?'block px-5 py-3 bg-[]':'hidden'}>Bring your laptop and charger! All cameras, studio microphones, lighting rigs, and content production gear are provided on-site in our Brussels creator studio. Need a loaner laptop? Let us know at check-in.</p>
                     </div>
                 </div>
             </section>
